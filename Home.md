@@ -6,7 +6,7 @@ Hugz
 
 
 
-(
+
 Atreus nació en las hostiles laderas del Monte Targón y fue bautizado en honor a una estrella de la constelación de la Guerra, conocida como Pantheon.
 
 Desde temprana edad, supo que estaba destinado para la batalla. Como muchos de su tribu, entrenó para unirse a la orden militar de Rakkor, los Ra'Horak. A pesar de no ser el guerrero más talentoso, de alguna manera Atreus perseveró, poniéndose de pie, ensangrentado y malherido, tras cada combate. Con el tiempo, desarrolló una feroz rivalidad con un compañero recluta, Pylas; no obstante, sin importar cuántas veces lanzaran a Atreus contra las rocas, él volvía a incorporarse. Pylas estaba sorprendido por su resistencia implacable y, mediante la sangre derramada en el círculo de entrenamiento, nació una verdadera hermandad.
