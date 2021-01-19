@@ -1,5 +1,5 @@
 # Probando la wiki de Github to guapa 
-Lorem ipsum dolor sit amet consectetur adipiscing elit nec, cubilia porta rutrum duis lobortis aenean arcu, est venenatis vitae aliquam turpis fermentum ut. Maecenas eu parturient habitant aliquam tincidunt cursus facilisi condimentum, duis eros porttitor tempus nunc egestas quam penatibus, mollis ad nulla tortor pulvinar netus sodales. ### Patata Tortor vel habitant faucibus urna volutpat aliquet non natoque, cras tincidunt ridiculus integer suscipit etiam elementum ac, in a est velit orci sociosqu libero.
+Lorem ipsum dolor sit amet consectetur adipiscing elit nec, cubilia porta rutrum duis lobortis aenean arcu, est venenatis vitae aliquam turpis fermentum ut. Maecenas eu parturient habitant aliquam tincidunt cursus facilisi condimentum, duis eros porttitor tempus nunc egestas quam penatibus, mollis ad nulla tortor pulvinar netus sodales. ###Patata Tortor vel habitant faucibus urna volutpat aliquet non natoque, cras tincidunt ridiculus integer suscipit etiam elementum ac, in a est velit orci sociosqu libero.
 
 
 ç
